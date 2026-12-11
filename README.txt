@@ -1,0 +1,2 @@
+20 Java lab sample execution captures for Saanidhya Pal (1BF25CS223).
+The PNGs reproduce the reference editor and console layout, using source and real run transcripts from the previously compiled and executed examples. They are rendered reference images, not screenshots of a student computer. Sample marks and CGPA are test inputs. Some source files were reconstructed from partially visible original screenshots; full source and logs are included.
